@@ -176,8 +176,8 @@ def generate_hero_banner() -> str:
     outer_wire = iso_wire_cube(945, 146, 138, CYAN, stroke_w=1.0, opacity=0.35)
     inner_wire = iso_wire_cube(945, 146, 86, PURPLE, stroke_w=0.9, opacity=0.45)
 
-    return f'''<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Prashant Kumar — Software Developer and AI Systems Engineer">
-  <title>Prashant Kumar — Futuristic 3D Developer Portfolio Banner</title>
+    return f'''<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Prashant Kumar — Aspiring Software Engineer | Full-Stack Developer | AI/ML Enthusiast">
+  <title>Prashant Kumar — Aspiring Software Engineer | Full-Stack Developer | AI/ML Enthusiast</title>
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#050811"/>
@@ -343,8 +343,8 @@ def generate_hero_banner() -> str:
     <text x="64" y="152" fill="url(#nameGrad)" font-family="{SANS}" font-size="56" font-weight="800" letter-spacing="-0.5">Prashant Kumar</text>
 
     <!-- Subtitle / Role Line -->
-    <text x="64" y="192" fill="#e2e8f0" font-family="{SANS}" font-size="21" font-weight="600" letter-spacing="0.2">
-      Software Developer <tspan fill="{CYAN}">·</tspan> AI Systems <tspan fill="{PURPLE}">·</tspan> Full-Stack Engineer
+    <text x="64" y="191" fill="#e2e8f0" font-family="{SANS}" font-size="18" font-weight="600" letter-spacing="0.1">
+      Aspiring Software Engineer <tspan fill="{CYAN}">|</tspan> Full-Stack Developer <tspan fill="{PURPLE}">|</tspan> AI/ML Enthusiast
     </text>
 
     <!-- Grounded One-Liner -->
@@ -691,7 +691,7 @@ PROJECTS = [
         "desc1": "Campus placement platform for DSA, Aptitude, CS core,",
         "desc2": "company-wise questions, tracking, and admin tools.",
         "tags": ["React", "Node.js", "Express", "MongoDB"],
-        "meta_left": "JavaScript · ★ 1 · Live on Vercel",
+        "meta_left": "JavaScript · ★ 1 · Full-Stack MERN",
         "meta_right": "View Repo →",
         "accent": "#a855f7",
         "accent2": "#3b82f6",

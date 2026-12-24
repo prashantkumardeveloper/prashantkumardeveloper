@@ -1,13 +1,13 @@
 <div align="center">
 
 <!-- Animated 3D Futuristic Hero Banner -->
-<img src="./assets/hero-banner.svg" alt="Prashant Kumar — Software Developer, AI Systems and Full-Stack Engineer" width="100%" />
+<img src="./assets/hero-banner.svg" alt="Prashant Kumar — Aspiring Software Engineer | Full-Stack Developer | AI/ML Enthusiast" width="100%" />
 
 <br />
 
 <!-- Animated Typing Introduction SVG -->
 <a href="https://github.com/prashantkumardeveloper">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=1100&color=00F0FF&center=true&vCenter=true&multiline=false&width=760&height=46&lines=Software+Developer+%7C+Full-Stack+%26+AI+Engineer;Building+Next.js%2C+TypeScript%2C+FastAPI+%26+Python+Systems;RAG+Pipelines+%C2%B7+Explainable+ML+%C2%B7+FinTech+%26+Security;B.Tech+4th+Year+CSE+Student+%C2%B7+Open+to+Opportunities" alt="Animated typing introduction: Software Developer, Full-Stack and AI Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1100&color=00F0FF&center=true&vCenter=true&multiline=false&width=820&height=42&lines=Aspiring+Software+Engineer+%7C+Full-Stack+Developer+%7C+AI%2FML+Enthusiast;Building+Next.js%2C+TypeScript%2C+FastAPI+%26+Python+Systems;RAG+Pipelines+%C2%B7+Explainable+ML+%C2%B7+FinTech+%26+Security;B.Tech+4th+Year+CSE+Student+%C2%B7+Open+to+Opportunities" alt="Animated typing headline: Aspiring Software Engineer | Full-Stack Developer | AI/ML Enthusiast" />
 </a>
 
 <p align="center">
@@ -79,7 +79,7 @@ contact:   developer.prashant.kumar@gmail.com
         <img src="./assets/projects/placement-hub.svg" alt="Placement Preparation Hub — Full-stack MERN campus placement platform" width="100%" />
       </a>
       <br />
-      <a href="https://placement-preparation-hub-hazel.vercel.app"><b>Live Demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/prashantkumardeveloper/placement-preparation-hub">Source Code →</a>
+      <a href="https://github.com/prashantkumardeveloper/placement-preparation-hub">Source Code →</a>
     </td>
   </tr>
   <tr>
@@ -159,7 +159,7 @@ contact:   developer.prashant.kumar@gmail.com
 <div align="center">
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=prashantkumardeveloper&show_icons=true&hide_border=false&bg_color=0a0e1a&title_color=00f0ff&icon_color=a855f7&text_color=cbd5e1&border_color=1e293b&border_radius=12&ring_color=3b82f6" alt="Prashant Kumar's GitHub Statistics" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api?username=prashantkumardeveloper&show_icons=true&hide=contribs&hide_border=false&bg_color=0a0e1a&title_color=00f0ff&icon_color=a855f7&text_color=cbd5e1&border_color=1e293b&border_radius=12&ring_color=3b82f6" alt="Prashant Kumar's GitHub Statistics" height="175" />
   &nbsp;
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prashantkumardeveloper&layout=compact&langs_count=8&hide_border=false&bg_color=0a0e1a&title_color=00f0ff&text_color=cbd5e1&border_color=1e293b&border_radius=12" alt="Most Used Languages across Prashant Kumar's public repositories" height="175" />
 </p>

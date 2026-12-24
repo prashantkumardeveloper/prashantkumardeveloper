@@ -65,7 +65,7 @@
 
     <!-- Bottom Divider & Meta -->
     <line x1="24" y1="176" x2="516" y2="176" stroke="#1e293b" stroke-width="1"/>
-    <text x="24" y="198" fill="#64748b" font-family="JetBrains Mono, Cascadia Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">JavaScript · ★ 1 · Live on Vercel</text>
+    <text x="24" y="198" fill="#64748b" font-family="JetBrains Mono, Cascadia Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">JavaScript · ★ 1 · Full-Stack MERN</text>
     <text x="516" y="198" text-anchor="end" fill="#a855f7" font-family="JetBrains Mono, Cascadia Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">View Repo →</text>
   </g>
   <rect x="0.75" y="0.75" width="538.5" height="216.5" rx="14" stroke="#1e293b" stroke-width="1.3"/>

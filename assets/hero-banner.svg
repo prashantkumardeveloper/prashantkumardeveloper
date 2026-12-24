@@ -1,5 +1,5 @@
-<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Prashant Kumar — Software Developer and AI Systems Engineer">
-  <title>Prashant Kumar — Futuristic 3D Developer Portfolio Banner</title>
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Prashant Kumar — Aspiring Software Engineer | Full-Stack Developer | AI/ML Enthusiast">
+  <title>Prashant Kumar — Aspiring Software Engineer | Full-Stack Developer | AI/ML Enthusiast</title>
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#050811"/>
@@ -165,8 +165,8 @@
     <text x="64" y="152" fill="url(#nameGrad)" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-0.5">Prashant Kumar</text>
 
     <!-- Subtitle / Role Line -->
-    <text x="64" y="192" fill="#e2e8f0" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="0.2">
-      Software Developer <tspan fill="#00f0ff">·</tspan> AI Systems <tspan fill="#a855f7">·</tspan> Full-Stack Engineer
+    <text x="64" y="191" fill="#e2e8f0" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="0.1">
+      Aspiring Software Engineer <tspan fill="#00f0ff">|</tspan> Full-Stack Developer <tspan fill="#a855f7">|</tspan> AI/ML Enthusiast
     </text>
 
     <!-- Grounded One-Liner -->
