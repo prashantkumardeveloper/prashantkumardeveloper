@@ -1,0 +1,72 @@
+<svg width="540" height="218" viewBox="0 0 540 218" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ScamRadar — CYBERSECURITY · MULTILINGUAL ML">
+  <title>ScamRadar</title>
+  <defs>
+    <linearGradient id="bg-scamradar" x1="0" y1="0" x2="540" y2="218" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080d1a"/>
+      <stop offset="100%" stop-color="#0d1326"/>
+    </linearGradient>
+    <radialGradient id="orb-scamradar" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(472 68) rotate(90) scale(95 110)">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#00f0ff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#080d1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top-scamradar" x1="0" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#00f0ff" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip-scamradar">
+      <rect x="0" y="0" width="540" height="218" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .float-scamradar { animation: floatCard 5.6s ease-in-out infinite; }
+    .pulse { animation: pDot 2.4s ease-in-out infinite; }
+    @keyframes floatCard {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes pDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+  <g clip-path="url(#clip-scamradar)">
+    <rect width="540" height="218" fill="url(#bg-scamradar)"/>
+    <rect width="540" height="218" fill="url(#orb-scamradar)"/>
+    <rect x="0" y="0" width="540" height="2.6" fill="url(#top-scamradar)"/>
+
+    <!-- Subtle grid hint top right -->
+    <g opacity="0.14" stroke="#a855f7" stroke-width="0.6">
+      <line x1="395" y1="0" x2="395" y2="128"/>
+      <line x1="435" y1="0" x2="435" y2="128"/>
+      <line x1="475" y1="0" x2="475" y2="128"/>
+      <line x1="515" y1="0" x2="515" y2="128"/>
+      <line x1="380" y1="42" x2="540" y2="42"/>
+      <line x1="380" y1="84" x2="540" y2="84"/>
+    </g>
+
+    <!-- 3D Isometric Emblem -->
+    <g class="float-scamradar"><ellipse cx="472" cy="70" rx="34" ry="18" fill="none" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1"/><ellipse cx="472" cy="70" rx="20" ry="10.5" fill="none" stroke="#00f0ff" stroke-opacity="0.6" stroke-width="1"/><g><polygon points="456.41,76.0 472.0,85.0 472.0,61.0 456.41,52.0" fill="#7e22ce" stroke="#e0f2fe" stroke-width="0.75" stroke-linejoin="round"/><polygon points="487.59,76.0 472.0,85.0 472.0,61.0 487.59,52.0" fill="#0e7490" stroke="#e0f2fe" stroke-width="0.75" stroke-linejoin="round"/><polygon points="472.0,43.0 487.59,52.0 472.0,61.0 456.41,52.0" fill="#a855f7" stroke="#e0f2fe" stroke-width="0.75" stroke-linejoin="round"/></g><circle cx="494" cy="62" r="3.5" fill="#a855f7" class="pulse"/></g>
+
+    <!-- Category Eyebrow -->
+    <circle cx="29" cy="30" r="3.5" fill="#a855f7" class="pulse"/>
+    <text x="40" y="34" fill="#a855f7" font-family="JetBrains Mono, Cascadia Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">CYBERSECURITY · MULTILINGUAL ML</text>
+
+    <!-- Title -->
+    <text x="24" y="68" fill="#f8fafc" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="700">ScamRadar</text>
+
+    <!-- 2-line Description -->
+    <text x="24" y="96" fill="#94a3b8" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.2">AI scam detector screening SMS, WhatsApp, phishing</text>
+    <text x="24" y="116" fill="#94a3b8" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.2">URLs, UPI requests, QR codes &amp; suspicious screenshots.</text>
+
+    <!-- Tech Stack Pills -->
+    <rect x="24" y="138" width="86" height="22" rx="5" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.32" stroke-width="0.9"/><text x="67.0" y="152.5" text-anchor="middle" fill="#cbd5e1" font-family="JetBrains Mono, Cascadia Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2">Next.js 15</text><rect x="118.0" y="138" width="66" height="22" rx="5" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.32" stroke-width="0.9"/><text x="150.8" y="152.5" text-anchor="middle" fill="#cbd5e1" font-family="JetBrains Mono, Cascadia Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2">FastAPI</text><rect x="191.6" y="138" width="86" height="22" rx="5" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.32" stroke-width="0.9"/><text x="234.6" y="152.5" text-anchor="middle" fill="#cbd5e1" font-family="JetBrains Mono, Cascadia Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2">PostgreSQL</text><rect x="285.6" y="138" width="100" height="22" rx="5" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.32" stroke-width="0.9"/><text x="335.4" y="152.5" text-anchor="middle" fill="#cbd5e1" font-family="JetBrains Mono, Cascadia Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2">Scikit-learn</text>
+
+    <!-- Bottom Divider & Meta -->
+    <line x1="24" y1="176" x2="516" y2="176" stroke="#1e293b" stroke-width="1"/>
+    <text x="24" y="198" fill="#64748b" font-family="JetBrains Mono, Cascadia Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">TypeScript · Python · ★ 1 · Docker</text>
+    <text x="516" y="198" text-anchor="end" fill="#a855f7" font-family="JetBrains Mono, Cascadia Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">View Repo →</text>
+  </g>
+  <rect x="0.75" y="0.75" width="538.5" height="216.5" rx="14" stroke="#1e293b" stroke-width="1.3"/>
+</svg>

@@ -1,0 +1,25 @@
+{
+  "type": "normal",
+  "fileName": "profile-cyber-3d.svg",
+  "backgroundColor": "#0a0e1a",
+  "foregroundColor": "#cbd5e1",
+  "strongColor": "#00f0ff",
+  "weakColor": "#64748b",
+  "radarColor": "#a855f7",
+  "growingAnimation": true,
+  "contribColors": [
+    "#151c33",
+    "#1d4ed8",
+    "#3b82f6",
+    "#8b5cf6",
+    "#00f0ff"
+  ],
+  "l10n": {
+    "commit": "Commit",
+    "repo": "Repo",
+    "review": "Review",
+    "pullreq": "PullReq",
+    "issue": "Issue",
+    "contrib": "Contributions"
+  }
+}

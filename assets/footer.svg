@@ -1,0 +1,82 @@
+<svg width="1200" height="170" viewBox="0 0 1200 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer — Thanks for visiting Prashant Kumar's GitHub Profile">
+  <title>Animated Futuristic Footer</title>
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1200" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#0a1024"/>
+      <stop offset="100%" stop-color="#110b29"/>
+    </linearGradient>
+    <linearGradient id="waveCyan" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="wavePurple" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.26"/>
+      <stop offset="50%" stop-color="#00f0ff" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.30"/>
+    </linearGradient>
+    <linearGradient id="topNeon" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#00f0ff" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#3b82f6" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#a855f7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sigGrad" x1="350" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="50%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="1200" height="170" rx="16"/>
+    </clipPath>
+  </defs>
+  <style>
+    .w1 { animation: waveDrift1 9s ease-in-out infinite; }
+    .w2 { animation: waveDrift2 11s ease-in-out infinite; }
+    .dot { animation: dotPulse 2.6s ease-in-out infinite; }
+    @keyframes waveDrift1 {
+      0%, 100% { transform: translateX(0px) translateY(0px); }
+      50% { transform: translateX(-36px) translateY(-5px); }
+    }
+    @keyframes waveDrift2 {
+      0%, 100% { transform: translateX(0px) translateY(0px); }
+      50% { transform: translateX(30px) translateY(4px); }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 0.95; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="170" fill="url(#fBg)"/>
+
+    <!-- Layered Animated Waves -->
+    <g class="w1">
+      <path d="M -80 112 C 120 72, 260 148, 460 104 C 660 60, 820 140, 1020 96 C 1140 70, 1220 110, 1320 92 L 1320 185 L -80 185 Z" fill="url(#waveCyan)"/>
+      <path d="M -80 112 C 120 72, 260 148, 460 104 C 660 60, 820 140, 1020 96 C 1140 70, 1220 110, 1320 92" stroke="#00f0ff" stroke-opacity="0.45" stroke-width="1.2" fill="none"/>
+    </g>
+    <g class="w2">
+      <path d="M -80 128 C 160 160, 320 86, 560 124 C 780 158, 940 84, 1180 122 C 1240 132, 1290 120, 1320 116 L 1320 185 L -80 185 Z" fill="url(#wavePurple)"/>
+      <path d="M -80 128 C 160 160, 320 86, 560 124 C 780 158, 940 84, 1180 122 C 1240 132, 1290 120, 1320 116" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1.2" fill="none"/>
+    </g>
+
+    <!-- Center Typography -->
+    <text x="600" y="54" text-anchor="middle" fill="url(#sigGrad)" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0.4">
+      Thanks for stopping by. Let&#39;s build something impactful.
+    </text>
+    <text x="600" y="82" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, Cascadia Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.2">
+      <tspan fill="#00f0ff" class="dot">●</tspan>  PRASHANT KUMAR  ·  GITHUB.COM/PRASHANTKUMARDEVELOPER  ·  OPEN TO COLLABORATION
+    </text>
+
+    <!-- Bottom signature -->
+    <text x="600" y="148" text-anchor="middle" fill="#cbd5e1" font-family="JetBrains Mono, Cascadia Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.6" opacity="0.72">
+      DESIGNED WITH SVG + CSS KEYFRAMES  ·  AUTO-UPDATED VIA GITHUB ACTIONS
+    </text>
+
+    <!-- Accent Border -->
+    <rect x="0" y="0" width="1200" height="2" fill="url(#topNeon)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="168.5" rx="16" stroke="#1e293b" stroke-width="1.2"/>
+</svg>
