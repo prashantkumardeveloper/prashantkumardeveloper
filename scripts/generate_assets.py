@@ -352,19 +352,19 @@ def generate_hero_banner() -> str:
       Building production-ready platforms with Next.js, TypeScript, FastAPI, Python &amp; Explainable AI.
     </text>
 
-    <!-- Mini Telemetry Pills (100% real verified GitHub metrics) -->
+    <!-- Mini Telemetry Pills (always accurate, never go stale) -->
     <g transform="translate(64, 248)" font-family="{MONO}" font-size="11.5">
-      <rect x="0" y="0" width="142" height="28" rx="6" fill="#0b1529" stroke="#1e293b"/>
-      <text x="12" y="18" fill="{CYAN}">24</text>
-      <text x="34" y="18" fill="{TEXT_SECONDARY}">Public Repos</text>
+      <rect x="0" y="0" width="146" height="28" rx="6" fill="#0b1529" stroke="#1e293b"/>
+      <text x="12" y="18" fill="{CYAN}">●</text>
+      <text x="28" y="18" fill="{TEXT_SECONDARY}">Full-Stack &amp; AI</text>
 
-      <rect x="154" y="0" width="148" height="28" rx="6" fill="#0b1529" stroke="#1e293b"/>
-      <text x="166" y="18" fill="{PURPLE}">96</text>
-      <text x="188" y="18" fill="{TEXT_SECONDARY}">Contributions</text>
+      <rect x="158" y="0" width="166" height="28" rx="6" fill="#0b1529" stroke="#1e293b"/>
+      <text x="170" y="18" fill="{PURPLE}">●</text>
+      <text x="186" y="18" fill="{TEXT_SECONDARY}">RAG · ML · Security</text>
 
-      <rect x="314" y="0" width="184" height="28" rx="6" fill="#0b1529" stroke="#1e293b"/>
-      <text x="326" y="18" fill="#60a5fa">●</text>
-      <text x="342" y="18" fill="{TEXT_SECONDARY}">TypeScript · Python</text>
+      <rect x="336" y="0" width="176" height="28" rx="6" fill="#0b1529" stroke="#1e293b"/>
+      <text x="348" y="18" fill="#60a5fa">●</text>
+      <text x="364" y="18" fill="{TEXT_SECONDARY}">TypeScript · Python</text>
     </g>
 
     <!-- Bottom HUD Footer Strip -->
