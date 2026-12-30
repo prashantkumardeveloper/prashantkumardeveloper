@@ -167,9 +167,9 @@ contact:   developer.prashant.kumar@gmail.com
 <div align="center">
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=prashantkumardeveloper&show_icons=true&hide=contribs&hide_border=false&bg_color=0a0e1a&title_color=00f0ff&icon_color=a855f7&text_color=cbd5e1&border_color=1e293b&border_radius=12&ring_color=3b82f6" alt="Prashant Kumar's GitHub Statistics" height="175" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=prashantkumardeveloper&show_icons=true&hide=contribs&hide_border=false&bg_color=0a0e1a&title_color=00f0ff&icon_color=a855f7&text_color=cbd5e1&border_color=1e293b&border_radius=12&ring_color=3b82f6" alt="Prashant Kumar's GitHub Statistics" height="175" />
   &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prashantkumardeveloper&layout=compact&langs_count=8&hide_border=false&bg_color=0a0e1a&title_color=00f0ff&text_color=cbd5e1&border_color=1e293b&border_radius=12" alt="Most Used Languages across Prashant Kumar's public repositories" height="175" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=prashantkumardeveloper&layout=compact&langs_count=8&hide_border=false&bg_color=0a0e1a&title_color=00f0ff&text_color=cbd5e1&border_color=1e293b&border_radius=12" alt="Most Used Languages across Prashant Kumar's public repositories" height="175" />
 </p>
 
 <p>
