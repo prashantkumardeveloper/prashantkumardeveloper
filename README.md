@@ -224,6 +224,12 @@ Replace YOUR_LEETCODE_USERNAME below and uncomment this section:
 <a href="https://github.com/prashantkumardeveloper">
   <img src="https://img.shields.io/badge/GitHub-prashantkumardeveloper-0b1120?style=for-the-badge&logo=github&logoColor=00f0ff&labelColor=060913" alt="GitHub Profile — prashantkumardeveloper" />
 </a>
+<a href="https://www.linkedin.com/in/prashantkumardeveloper/">
+  <img src="https://img.shields.io/badge/LinkedIn-prashantkumardeveloper-0b1120?style=for-the-badge&labelColor=0A66C2" alt="LinkedIn — prashantkumardeveloper" />
+</a>
+<a href="https://leetcode.com/u/Prashant81029/">
+  <img src="https://img.shields.io/badge/LeetCode-Prashant81029-0b1120?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=060913" alt="LeetCode — Prashant81029" />
+</a>
 <a href="mailto:developer.prashant.kumar@gmail.com">
   <img src="https://img.shields.io/badge/Email-developer.prashant.kumar%40gmail.com-0b1120?style=for-the-badge&logo=gmail&logoColor=a855f7&labelColor=060913" alt="Email — developer.prashant.kumar@gmail.com" />
 </a>
