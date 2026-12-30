@@ -68,89 +68,97 @@ contact:   developer.prashant.kumar@gmail.com
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/prashantkumardeveloper/MockMate">
+      <a href="https://mock-mate-delta-five.vercel.app">
         <img src="./assets/projects/mockmate.svg" alt="MockMate AI — AI-powered mock interview platform" width="100%" />
       </a>
       <br />
-      <a href="https://mock-mate-delta-five.vercel.app"><b>Live Demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/prashantkumardeveloper/MockMate">Source Code →</a>
+      <a href="https://mock-mate-delta-five.vercel.app">
+        <img src="https://img.shields.io/badge/%F0%9F%9A%80_LIVE_DEMO-00f0ff?style=for-the-badge&labelColor=060913" alt="Launch MockMate AI Live Demo" />
+      </a>
+      <a href="https://github.com/prashantkumardeveloper/MockMate">
+        <img src="https://img.shields.io/badge/%F0%9F%92%BB_Source_Code-1e293b?style=flat-square&labelColor=0b1120" alt="MockMate AI Source Code" />
+      </a>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/prashantkumardeveloper/placement-preparation-hub">
+      <a href="https://placement-preparation-hub-web.vercel.app">
         <img src="./assets/projects/placement-hub.svg" alt="Placement Preparation Hub — Full-stack MERN campus placement platform" width="100%" />
       </a>
       <br />
-      <a href="https://github.com/prashantkumardeveloper/placement-preparation-hub">Source Code →</a>
+      <a href="https://placement-preparation-hub-web.vercel.app">
+        <img src="https://img.shields.io/badge/%F0%9F%9A%80_LIVE_DEMO-00f0ff?style=for-the-badge&labelColor=060913" alt="Launch Placement Preparation Hub Live Demo" />
+      </a>
+      <a href="https://github.com/prashantkumardeveloper/placement-preparation-hub">
+        <img src="https://img.shields.io/badge/%F0%9F%92%BB_Source_Code-1e293b?style=flat-square&labelColor=0b1120" alt="Placement Preparation Hub Source Code" />
+      </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/prashantkumardeveloper/ecommerce-website">
-        <img src="./assets/projects/shopsphere.svg" alt="ShopSphere — Multi-role e-commerce marketplace" width="100%" />
-      </a>
-      <br />
-      <a href="https://github.com/prashantkumardeveloper/ecommerce-website">Source Code →</a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/prashantkumardeveloper/DocuChat">
+      <a href="https://docuchat-beige-one.vercel.app">
         <img src="./assets/projects/docuchat.svg" alt="DocuChat — AI-powered PDF and document RAG chatbot" width="100%" />
       </a>
       <br />
-      <a href="https://github.com/prashantkumardeveloper/DocuChat">Source Code →</a>
+      <a href="https://docuchat-beige-one.vercel.app">
+        <img src="https://img.shields.io/badge/%F0%9F%9A%80_LIVE_DEMO-00f0ff?style=for-the-badge&labelColor=060913" alt="Launch DocuChat Live Demo" />
+      </a>
+      <a href="https://github.com/prashantkumardeveloper/DocuChat">
+        <img src="https://img.shields.io/badge/%F0%9F%92%BB_Source_Code-1e293b?style=flat-square&labelColor=0b1120" alt="DocuChat Source Code" />
+      </a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/prashantkumardeveloper/ScamRadar">
+      <a href="https://scamradar-gamma.vercel.app">
         <img src="./assets/projects/scamradar.svg" alt="ScamRadar — AI-powered multilingual scam detection platform" width="100%" />
       </a>
       <br />
-      <a href="https://github.com/prashantkumardeveloper/ScamRadar">Source Code →</a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/prashantkumardeveloper/TaxSaathi">
-        <img src="./assets/projects/taxsaathi.svg" alt="TaxSaathi — FY 2026-27 Indian tax engine and document extraction platform" width="100%" />
+      <a href="https://scamradar-gamma.vercel.app">
+        <img src="https://img.shields.io/badge/%F0%9F%9A%80_LIVE_DEMO-00f0ff?style=for-the-badge&labelColor=060913" alt="Launch ScamRadar Live Demo" />
       </a>
-      <br />
-      <a href="https://github.com/prashantkumardeveloper/TaxSaathi">Source Code →</a>
+      <a href="https://github.com/prashantkumardeveloper/ScamRadar">
+        <img src="https://img.shields.io/badge/%F0%9F%92%BB_Source_Code-1e293b?style=flat-square&labelColor=0b1120" alt="ScamRadar Source Code" />
+      </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/prashantkumardeveloper/provisio">
+      <a href="https://taxsaathi-pearl.vercel.app">
+        <img src="./assets/projects/taxsaathi.svg" alt="TaxSaathi — FY 2026-27 Indian tax engine and document extraction platform" width="100%" />
+      </a>
+      <br />
+      <a href="https://taxsaathi-pearl.vercel.app">
+        <img src="https://img.shields.io/badge/%F0%9F%9A%80_LIVE_DEMO-00f0ff?style=for-the-badge&labelColor=060913" alt="Launch TaxSaathi Live Demo" />
+      </a>
+      <a href="https://github.com/prashantkumardeveloper/TaxSaathi">
+        <img src="https://img.shields.io/badge/%F0%9F%92%BB_Source_Code-1e293b?style=flat-square&labelColor=0b1120" alt="TaxSaathi Source Code" />
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://provisio-sage-tau.vercel.app">
         <img src="./assets/projects/provisio.svg" alt="Provisio — Enterprise Identity Lifecycle Management and AI Access Governance" width="100%" />
       </a>
       <br />
-      <a href="https://github.com/prashantkumardeveloper/provisio">Source Code →</a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/prashantkumardeveloper/ledgerguard">
-        <img src="./assets/projects/ledgerguard.svg" alt="LedgerGuard — AI-assisted AML transaction monitoring and investigation platform" width="100%" />
+      <a href="https://provisio-sage-tau.vercel.app">
+        <img src="https://img.shields.io/badge/%F0%9F%9A%80_LIVE_DEMO-00f0ff?style=for-the-badge&labelColor=060913" alt="Launch Provisio Live Demo" />
       </a>
-      <br />
-      <a href="https://github.com/prashantkumardeveloper/ledgerguard">Source Code →</a>
+      <a href="https://github.com/prashantkumardeveloper/provisio">
+        <img src="https://img.shields.io/badge/%F0%9F%92%BB_Source_Code-1e293b?style=flat-square&labelColor=0b1120" alt="Provisio Source Code" />
+      </a>
     </td>
   </tr>
 </table>
 
 </div>
 
-<details>
-<summary><b>Explore More Public Repositories</b></summary>
+### More Live Applications
 
-<br />
-
-| Repository | Description | Primary Stack |
-| :--- | :--- | :--- |
-| [**AgentDesk**](https://github.com/prashantkumardeveloper/AgentDesk) | Multi-agent AI customer support platform | Next.js · FastAPI · LangGraph · Gemini · MongoDB |
-| [**SQLGenie**](https://github.com/prashantkumardeveloper/SQLGenie) | Natural language to SQL platform with visualizations & explanations | TypeScript · AI |
-| [**FraudShield**](https://github.com/prashantkumardeveloper/FraudShield) | Real-time transaction fraud detection with SMOTE, XGBoost & SHAP | Next.js · FastAPI · Python |
-| [**RaktMitra**](https://github.com/prashantkumardeveloper/raktmitra) | Emergency blood donor coordination platform | Next.js · PostgreSQL+PostGIS · BullMQ · Socket.IO |
-| [**PatchWise**](https://github.com/prashantkumardeveloper/patchwise) | Explainable vulnerability prioritization & remediation platform | TypeScript · Docker |
-| [**Dastavez**](https://github.com/prashantkumardeveloper/dastavez) | Privacy-first family document vault with browser-side encryption | TypeScript |
-| [**AutoShip**](https://github.com/prashantkumardeveloper/autoship-devops-platform) | DevOps CI/CD automation platform with GitHub Actions, Docker & AWS | TypeScript · Docker · Actions |
-| [**DemandCast**](https://github.com/prashantkumardeveloper/DemandCast) | Retail sales analytics & time-series demand forecasting platform | React · FastAPI · Python |
-
-</details>
+| Project | Summary & Stack | Live Demo | Source Code |
+| :--- | :--- | :---: | :---: |
+| **ShelfSense** | AI-powered retail inventory & demand forecasting (`Next.js` · `TypeScript` · `MongoDB`) | [![Live Demo](https://img.shields.io/badge/%F0%9F%9A%80_LIVE_DEMO-00f0ff?style=for-the-badge&labelColor=060913)](https://shelfsense-weld.vercel.app) | [![Source Code](https://img.shields.io/badge/%F0%9F%92%BB_Source_Code-1e293b?style=flat-square&labelColor=0b1120)](https://github.com/prashantkumardeveloper/shelfsense) |
+| **RetailMind AI** | AI retail & e-commerce intelligence platform (`Python` · `Next.js` · `Predictive Analytics`) | [![Live Demo](https://img.shields.io/badge/%F0%9F%9A%80_LIVE_DEMO-00f0ff?style=for-the-badge&labelColor=060913)](https://retailmind-ai-nine.vercel.app) | [![Source Code](https://img.shields.io/badge/%F0%9F%92%BB_Source_Code-1e293b?style=flat-square&labelColor=0b1120)](https://github.com/prashantkumardeveloper/Artificial_Intelligence_in_Retail_and_E_commerce__Transforming_Customer_Experience-) |
+| **PatchWise** | Explainable vulnerability prioritization & remediation (`TypeScript` · `Docker`) | [![Live Demo](https://img.shields.io/badge/%F0%9F%9A%80_LIVE_DEMO-00f0ff?style=for-the-badge&labelColor=060913)](https://patchwise-bice.vercel.app) | [![Source Code](https://img.shields.io/badge/%F0%9F%92%BB_Source_Code-1e293b?style=flat-square&labelColor=0b1120)](https://github.com/prashantkumardeveloper/patchwise) |
+| **RaktMitra** | Emergency blood donor coordination platform (`Next.js` · `PostgreSQL+PostGIS` · `Socket.IO`) | [![Live Demo](https://img.shields.io/badge/%F0%9F%9A%80_LIVE_DEMO-00f0ff?style=for-the-badge&labelColor=060913)](https://raktmitra-one.vercel.app) | [![Source Code](https://img.shields.io/badge/%F0%9F%92%BB_Source_Code-1e293b?style=flat-square&labelColor=0b1120)](https://github.com/prashantkumardeveloper/raktmitra) |
+| **FraudShield** | Real-time transaction fraud detection (`Next.js` · `FastAPI` · `XGBoost` · `SHAP`) | [![Live Demo](https://img.shields.io/badge/%F0%9F%9A%80_LIVE_DEMO-00f0ff?style=for-the-badge&labelColor=060913)](https://fraudshield-sooty.vercel.app) | [![Source Code](https://img.shields.io/badge/%F0%9F%92%BB_Source_Code-1e293b?style=flat-square&labelColor=0b1120)](https://github.com/prashantkumardeveloper/FraudShield) |
+| **SQLGenie** | Natural language to SQL with visualizations & explanations (`TypeScript` · `AI`) | [![Live Demo](https://img.shields.io/badge/%F0%9F%9A%80_LIVE_DEMO-00f0ff?style=for-the-badge&labelColor=060913)](https://sqlgenie-seven.vercel.app) | [![Source Code](https://img.shields.io/badge/%F0%9F%92%BB_Source_Code-1e293b?style=flat-square&labelColor=0b1120)](https://github.com/prashantkumardeveloper/SQLGenie) |
+| **AgentDesk** | Multi-agent AI customer support platform (`Next.js` · `FastAPI` · `LangGraph` · `Gemini`) | [![Live Demo](https://img.shields.io/badge/%F0%9F%9A%80_LIVE_DEMO-00f0ff?style=for-the-badge&labelColor=060913)](https://agentdesk-lemon.vercel.app) | [![Source Code](https://img.shields.io/badge/%F0%9F%92%BB_Source_Code-1e293b?style=flat-square&labelColor=0b1120)](https://github.com/prashantkumardeveloper/AgentDesk) |
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
