@@ -26,7 +26,7 @@
 
 ## About Me
 
-I'm **Prashant Kumar**, a **B.Tech 4th-year Computer Science & Engineering student** focused on designing and shipping **production-grade full-stack applications and AI-powered systems**.
+I'm **Prashant Kumar**, a **Bachelor of Engineering 4th-year Computer Science & Engineering student** focused on designing and shipping **production-grade full-stack applications and AI-powered systems**.
 
 My work sits at the intersection of **modern web engineering**, **applied AI / machine learning**, and **security & FinTech systems** — favoring clean architecture, deterministic safety boundaries where accuracy matters, explainable ML, and strong developer experience.
 
